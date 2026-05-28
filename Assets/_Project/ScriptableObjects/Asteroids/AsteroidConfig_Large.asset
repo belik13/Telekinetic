@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d5432568b7042bc48a82362649edce6e, type: 3}
+  m_Name: AsteroidConfig_Large
+  m_EditorClassIdentifier: Assembly-CSharp::Telekinetic.Config.AsteroidConfig
+  size: 0
+  health: 100
+  mass: 30
+  damageToShip: 30
+  impactForceThreshold: 10
+  fragmentsOnDestroy: 1
+  fragmentPrefab: {fileID: 6425698852903341800, guid: 93391844f2215b3449db04104fce870d, type: 3}
+  fragmentCount: 3
